@@ -1,6 +1,6 @@
 #Name:Rokhaya Diagne
 #Date:12/7/2025
-#The purpose of the provided Python program is to generate and display a perfect circle using the Sine and Cosine
+#The purpose of the program is to generate and display a circle using the Sine and Cosine
 
 import matplotlib.pyplot as plt
 import math
